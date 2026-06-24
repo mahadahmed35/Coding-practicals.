@@ -12,4 +12,4 @@ function  calculateAge(birthYear, year) {
     return `You will be born in ${age} ${yearWord}.`;
   };
 
-console.log(calculateAge(2000, 2012));
+console.log(calculateAge(2000, 2003));
