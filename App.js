@@ -1,33 +1,15 @@
-// 
-function whatday(num) { 
+function  calculateAge(birthYear, year) {  
+  // enter your code here.
+    const age = Math.abs(year - birthYear);
 
-  // put your code here
-switch(num){
-    case 1:
-    return 'Sunday'
-    break;
-    case 2:
-    return "Monday"
-    break;
-    case 3:
-    return "Tuesday"
-    break;
-    case 4 :
-    return "Wednesday"
-    break;
-    case 5 :
-    return "Thursday"
-    break;
-    case 6:
-    return "Friday"
-    break;
-    case 7 :
-    return "Saturday"
-    break;
-    default : 
-    return "Wrong, please enter a number between 1 and 7"
-}
+  if(birthYear === year){
+    return "You were born this very year!";
+  } 
+    const yearWord= age === 1? "year":"years"
+     if(year > birthYear){
+    return  `You are ${age} ${yearWord} old.`;
+  } 
+    return `You will be born in ${age} ${yearWord}.`;
+  };
 
-}
-
-console.log(whatday(3))
+console.log(calculateAge(2000, 2012));
