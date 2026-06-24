@@ -30,4 +30,4 @@ switch(num){
 
 }
 
-console.log(whatday(7))
+console.log(whatday(3))
